@@ -69,6 +69,7 @@ The project focuses on a clean user interface, responsive layouts, meaningful pe
 
 ## 📁 Project Structure
 
+```text
 ProStopWatch/
 │
 ├── screenshots/
@@ -82,6 +83,7 @@ ProStopWatch/
 ├── script.js
 ├── style.css
 └── README.md
+```
 
 ## 🚀 Getting Started
 
